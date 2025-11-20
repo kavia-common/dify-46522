@@ -59,7 +59,7 @@
     "@lexical/utils": "^0.37.0",
     "@monaco-editor/react": "^4.7.0",
     "@octokit/core": "^6.1.6",
-    "@octokit/request-error": "^6.1.8",
+    "@octokit/request-error": "^7.1.0",
     "@remixicon/react": "^4.7.0",
     "@sentry/react": "^8.55.0",
     "@svgdotjs/svg.js": "^3.2.5",
